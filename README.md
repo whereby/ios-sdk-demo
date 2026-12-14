@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository contains a sample app in Swift using the [Whereby iOS SDK](https://github.com/whereby/ios-sdk).
+This repository contains a sample app in Swift that shows how to integrate the [Whereby iOS SDK](https://github.com/whereby/ios-sdk) into a UIKit app. It demonstrates how to embed `WherebyRoomViewController` as a child view controller or push it full screen, configure the room with `WherebyRoomConfig`, toggle the microphone and camera, and handle room events through `WherebyRoomViewControllerDelegate`.
 
 Other platforms:
 
@@ -11,46 +11,24 @@ Other platforms:
 
 | Screen 1 | Screen 2 | Screen 3 |
 |-------------|-------------|-------------|
-| <img src="Screenshots/Screen1.png" alt="Screen1" width="200"/> | <img src="Screenshots/Screen2.png" alt="Screen2" width="200"/> | <img src="Screenshots/Screen3.png" alt="Screen2" width="200"/> |
+| <img src="Screenshots/Screen1.png" alt="Screen1" width="200"/> | <img src="Screenshots/Screen2.png" alt="Screen2" width="200"/> | <img src="Screenshots/Screen3.png" alt="Screen3" width="200"/> |
 
 ## Prerequisites
 
 - The latest stable version of [Xcode](https://apps.apple.com/us/app/xcode/id497799835)
-- The latest stable version of [cocoapods](https://cocoapods.org/)
-- Sign up to [Whereby Embedded](https://whereby.com/information/embedded/) account
-- [Create a room](https://docs.whereby.com/creating-and-deleting-rooms) in your Whereby Embedded account
+- A [Whereby Embedded](https://whereby.com/information/embedded/) account
+- A room URL. See [Creating and deleting rooms](https://docs.whereby.com/creating-and-deleting-rooms) for how to create rooms.
+- A physical iOS device is recommended, since the simulator has no camera.
 
-## Using the app with Cocoapods
+## Running the demo
 
-1. Install WherebySDK dependency using cocoapods. Starting at the root folder of this repo:
+The Whereby SDK is already added as a Swift Package dependency, so there is nothing to install.
 
-```
-cd [project root path]/Demo-CocoaPods
-pod install
-```
+1. Open `Demo-SwiftPM/WherebySDKDemo.xcodeproj` in Xcode and wait for the package dependencies to resolve.
+2. In `DemoViewController.swift`, set `roomUrlString` to your room URL. You can also type it in the text field when the app is running.
+3. Run the project and tap **Embed room** or **Push room** to join.
 
-2. Open `WherebySDKDemo.xcworkspace` in Xcode.
-3. In `DemoViewController.swift` provide your room URL to open in the demo app.
-4. Run the project.
-
-## Using the app with Swift Package Manager
-
-1. Navigate to the Demo-SwiftPM folder:
-
-```
-cd [project root path]/Demo-SwiftPM
-```
-
-2. Open `WherebySDKDemo.xcodeproj` in Xcode.
-3. Select **File > Add Packages...**
-4. In the Search or Enter Package URL text field, enter the repository URL
-
-```
-https://github.com/whereby/ios-sdk.git
-```
-
-5. In `DemoViewController.swift` provide your room URL to open in the demo app.
-6. Run the project.
+For SDK setup steps and options, see the [Whereby for iOS](https://docs.whereby.com/whereby-for-mobile-development/whereby-for-ios) documentation and the [iOS SDK README](https://github.com/whereby/ios-sdk).
 
 ## Disclaimer
 
